@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>WebDev Course</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>User Registration</h2>
+    <form>
+      <!-- Personal Info -->
+      <fieldset>
+        <legend>Personal Information</legend><br>
+        <label for="fname">First Name:</label>
+        <input type="text" name="fname" id="fname" required><br>
+
+        <label for="lname">Last Name:</label>
+        <input type="text" name="lname" id="lname" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required><br>
+
+        <label for="phone">Phone No:</label>
+        <input type="tel" name="phone" id="phone" placeholder="123-456-7890"><br>
+      </fieldset>
+
+      <!-- Account Info -->
+      <fieldset>
+        <legend>Account Information</legend><br>
+        <label for="username">Username:</label>
+        <input type="text" name="username" id="username" required><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required><br>
+
+        <label for="cpassword">Confirm Password:</label>
+        <input type="password" name="cpassword" id="cpassword" required><br>
+      </fieldset>
+
+      <!-- Additional Info -->
+      <fieldset>
+        <legend>Additional Information</legend><br>
+        <label for="birthdate">Birth Date:</label>
+        <input type="date" name="birthdate" id="birthdate"><br>
+
+        <label for="course-level">Course Level:</label>
+        <select id="course-level" name="course-level">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select><br>
+
+        <p>Interests:</p>
+        <input type="checkbox" id="frontend" name="interest" value="frontend">
+        <label for="frontend">Frontend</label>
+
+        <input type="checkbox" id="fullstack" name="interest" value="fullstack">
+        <label for="fullstack">Full Stack Developer</label>
+
+        <input type="checkbox" id="backend" name="interest" value="backend">
+        <label for="backend">Backend</label><br>
+
+        <label for="comments">Comment:</label>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+      </fieldset>
+
+      <br>
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy;2023 Web Development Course. All rights reserved.</p>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="registration.html">Registration</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
